@@ -1,7 +1,7 @@
 {
   "hashtag": "iugnorge",
-  "generated": "2026-12-01T18:31:08.272Z",
-  "lastSequence": 7290370,
+  "generated": "2026-12-02T00:51:28.326Z",
+  "lastSequence": 7290740,
   "mappers": [
     "Heidi Bergfald",
     "mnsbdy",
@@ -491,364 +491,6 @@
     "BirkHe"
   ],
   "projects": [
-    {
-      "id": 69669,
-      "source": "changesets",
-      "changesets": [
-        192714612,
-        192715049,
-        192716402,
-        192716412,
-        192716533,
-        192716567,
-        192716604,
-        192716782,
-        192716800,
-        192716831,
-        192716882,
-        192717036,
-        192717039,
-        192717008,
-        192717086,
-        192717181,
-        192715660,
-        192715675,
-        192718101,
-        192718143,
-        192718183,
-        192718371,
-        192718391,
-        192718428,
-        192718446,
-        192718486,
-        192718538,
-        192718567,
-        192718630,
-        192718748,
-        192718871,
-        192718913,
-        192718939,
-        192719073,
-        192719103,
-        192719117,
-        192719118,
-        192719152,
-        192719265,
-        192717225,
-        192717227,
-        192717236,
-        192717285,
-        192718506,
-        192718521,
-        192718596,
-        192718621,
-        192716743
-      ],
-      "mappers": [
-        "Anders Stokka",
-        "Prabinas123",
-        "IngvildRH",
-        "Laneamedi",
-        "kerim øzil",
-        "Heidi Bergfald",
-        "DieterIssler",
-        "søren nykjær boje",
-        "Lise Krogsti",
-        "Mianordy",
-        "BirkHe",
-        "eivhag",
-        "clarkography",
-        "Erlend Nilsen Anfinnsen",
-        "HVaadal"
-      ],
-      "firstEdit": "2026-12-01T16:13:22Z",
-      "lastEdit": "2026-12-01T18:06:42Z",
-      "editPoints": [
-        [
-          6.1044,
-          5.7808
-        ],
-        [
-          6.1039,
-          5.7815
-        ],
-        [
-          6.1007,
-          5.7768
-        ],
-        [
-          6.077,
-          5.7847
-        ],
-        [
-          6.0742,
-          5.7731
-        ],
-        [
-          6.1153,
-          5.8058
-        ],
-        [
-          6.1427,
-          5.8384
-        ],
-        [
-          6.0015,
-          5.7521
-        ],
-        [
-          6.0743,
-          5.7736
-        ],
-        [
-          5.9851,
-          5.7328
-        ],
-        [
-          6.1124,
-          5.8058
-        ],
-        [
-          5.9935,
-          5.7494
-        ],
-        [
-          6.0632,
-          5.765
-        ],
-        [
-          6.1016,
-          5.7759
-        ],
-        [
-          6.1026,
-          5.7749
-        ],
-        [
-          6.1018,
-          5.7749
-        ],
-        [
-          6.0696,
-          5.763
-        ],
-        [
-          6.1046,
-          5.7801
-        ],
-        [
-          6.0817,
-          5.7866
-        ],
-        [
-          6.1458,
-          5.8302
-        ],
-        [
-          6.0686,
-          5.7704
-        ],
-        [
-          6.0601,
-          5.7648
-        ],
-        [
-          6.0687,
-          5.7704
-        ],
-        [
-          6.0689,
-          5.7701
-        ],
-        [
-          6.1454,
-          5.8305
-        ],
-        [
-          6.0722,
-          5.7818
-        ],
-        [
-          5.9854,
-          5.7315
-        ],
-        [
-          6.0575,
-          5.7642
-        ],
-        [
-          6.0576,
-          5.7641
-        ],
-        [
-          6.1292,
-          5.8309
-        ],
-        [
-          6.0601,
-          5.763
-        ],
-        [
-          6.1723,
-          5.839
-        ],
-        [
-          6.0337,
-          5.7588
-        ],
-        [
-          6.0658,
-          5.7649
-        ],
-        [
-          6.0026,
-          5.7516
-        ],
-        [
-          6.0478,
-          5.7581
-        ],
-        [
-          6.0848,
-          5.7844
-        ],
-        [
-          5.994,
-          5.7491
-        ],
-        [
-          5.9864,
-          5.7323
-        ],
-        [
-          6.1726,
-          5.8441
-        ],
-        [
-          6.1447,
-          5.8314
-        ],
-        [
-          6.1152,
-          5.8118
-        ],
-        [
-          6.0659,
-          5.77
-        ],
-        [
-          6.1071,
-          5.8013
-        ],
-        [
-          6.1453,
-          5.8308
-        ],
-        [
-          6.0724,
-          5.7786
-        ],
-        [
-          6.0018,
-          5.7515
-        ],
-        [
-          6.0768,
-          5.7839
-        ]
-      ],
-      "editBbox": [
-        5.9847913,
-        5.7307418,
-        6.1738253,
-        5.845375
-      ],
-      "name": "Map Eku, Abraka and Obiaruku Delta State for Smart and Resilience City Development ",
-      "shortDescription": "Adding missing buildings to OSM is crucial for improving both the accuracy and usefulness of the map. By including these buildings, users can better navigate their surroundings, easily locate homes, businesses, and services. Additionally, accurate building data supports emergency response and humanitarian efforts, enabling teams to plan, coordinate, and execute rescue operations more efficiently i",
-      "bbox": [
-        5.970137,
-        5.718517,
-        6.185516,
-        5.867764
-      ],
-      "centre": [
-        6.0778265000000005,
-        5.7931405
-      ],
-      "created": "2026-11-17T18:41:21.837000Z",
-      "status": "PUBLISHED",
-      "countries": [
-        "Nigeria"
-      ],
-      "organisation": "TomTom",
-      "campaigns": [],
-      "mappingTypes": [
-        "BUILDINGS",
-        "ROADS"
-      ],
-      "percentMapped": 55,
-      "percentValidated": 9,
-      "changesetComment": "#hotosm-project-69669 #tt_event #MappersSquad #YouthMappers #MappersSquadNov2026 Added, Modified Buildings and Highways",
-      "metadataAt": "2026-12-01T18:06:42Z"
-    },
-    {
-      "id": 50365,
-      "source": "changesets",
-      "changesets": [
-        192716575,
-        192717236
-      ],
-      "mappers": [
-        "Erlend Nilsen Anfinnsen"
-      ],
-      "firstEdit": "2026-12-01T17:01:31Z",
-      "lastEdit": "2026-12-01T17:17:11Z",
-      "editPoints": [
-        [
-          -73.9735,
-          5.0028
-        ],
-        [
-          6.1152,
-          5.8118
-        ]
-      ],
-      "editBbox": [
-        -73.9734908,
-        5.0028015,
-        6.1165483,
-        5.8136996
-      ],
-      "name": "Mapa de afectaciones proyecto Chivor II Norte Bacatá",
-      "shortDescription": "Mapa agectaciones Torres de Alta Tensión en la regiones de Tabio y Subachoque Utilizar el visor de imagenes mundiales de Esri (Claridad Beta) para mapear este proyecto",
-      "bbox": [
-        -74.231428,
-        4.856714,
-        -73.905623,
-        5.180473
-      ],
-      "centre": [
-        -74.06852549999999,
-        5.0185935
-      ],
-      "created": "2026-05-09T12:45:02.326000Z",
-      "status": "PUBLISHED",
-      "countries": [
-        "Colombia"
-      ],
-      "organisation": "Centro de Estudios  Pomote de Unaula",
-      "campaigns": [],
-      "mappingTypes": [
-        "ROADS",
-        "BUILDINGS",
-        "WATERWAYS",
-        "LAND_USE"
-      ],
-      "percentMapped": 81,
-      "percentValidated": 0,
-      "changesetComment": "#hotosm-project-50365",
-      "metadataAt": "2026-12-01T17:17:11Z"
-    },
     {
       "id": 68448,
       "source": "changesets",
@@ -1880,7 +1522,11 @@
         192682446,
         192682615,
         192682819,
-        192683302
+        192683302,
+        192725045,
+        192728484,
+        192728541,
+        192728892
       ],
       "mappers": [
         "HVaadal",
@@ -1996,7 +1642,7 @@
         "Øystein Fidjestøl"
       ],
       "firstEdit": "2026-10-27T19:59:55Z",
-      "lastEdit": "2026-11-30T22:28:59Z",
+      "lastEdit": "2026-12-01T22:46:05Z",
       "editPoints": [
         [
           32.4395,
@@ -6021,6 +5667,22 @@
         [
           32.3874,
           0.8115
+        ],
+        [
+          32.3912,
+          0.7813
+        ],
+        [
+          32.3912,
+          0.7813
+        ],
+        [
+          32.3845,
+          0.8057
+        ],
+        [
+          32.3675,
+          0.7959
         ]
       ],
       "editBbox": [
@@ -6056,7 +5718,420 @@
       "percentMapped": 29,
       "percentValidated": 0,
       "changesetComment": "#hotosm-project-68448 #mapuganda #SpatialMappersUganda #tt_event mapped roads and buildings",
-      "metadataAt": "2026-11-30T22:28:59Z"
+      "metadataAt": "2026-12-01T22:46:05Z"
+    },
+    {
+      "id": 69669,
+      "source": "changesets",
+      "changesets": [
+        192714612,
+        192715049,
+        192716402,
+        192716412,
+        192716533,
+        192716567,
+        192716604,
+        192716782,
+        192716800,
+        192716831,
+        192716882,
+        192717036,
+        192717039,
+        192717008,
+        192717086,
+        192717181,
+        192715660,
+        192715675,
+        192718101,
+        192718143,
+        192718183,
+        192718371,
+        192718391,
+        192718428,
+        192718446,
+        192718486,
+        192718538,
+        192718567,
+        192718630,
+        192718748,
+        192718871,
+        192718913,
+        192718939,
+        192719073,
+        192719103,
+        192719117,
+        192719118,
+        192719152,
+        192719265,
+        192717225,
+        192717227,
+        192717236,
+        192717285,
+        192718506,
+        192718521,
+        192718596,
+        192718621,
+        192716743,
+        192719964,
+        192720508,
+        192720559,
+        192720342,
+        192720911,
+        192720965,
+        192720680,
+        192720131,
+        192720466,
+        192720603,
+        192720096
+      ],
+      "mappers": [
+        "Anders Stokka",
+        "Prabinas123",
+        "IngvildRH",
+        "Laneamedi",
+        "kerim øzil",
+        "Heidi Bergfald",
+        "DieterIssler",
+        "søren nykjær boje",
+        "Lise Krogsti",
+        "Mianordy",
+        "BirkHe",
+        "eivhag",
+        "clarkography",
+        "Erlend Nilsen Anfinnsen",
+        "HVaadal"
+      ],
+      "firstEdit": "2026-12-01T16:13:22Z",
+      "lastEdit": "2026-12-01T18:56:39Z",
+      "editPoints": [
+        [
+          6.1044,
+          5.7808
+        ],
+        [
+          6.1039,
+          5.7815
+        ],
+        [
+          6.1007,
+          5.7768
+        ],
+        [
+          6.077,
+          5.7847
+        ],
+        [
+          6.0742,
+          5.7731
+        ],
+        [
+          6.1153,
+          5.8058
+        ],
+        [
+          6.1427,
+          5.8384
+        ],
+        [
+          6.0015,
+          5.7521
+        ],
+        [
+          6.0743,
+          5.7736
+        ],
+        [
+          5.9851,
+          5.7328
+        ],
+        [
+          6.1124,
+          5.8058
+        ],
+        [
+          5.9935,
+          5.7494
+        ],
+        [
+          6.0632,
+          5.765
+        ],
+        [
+          6.1016,
+          5.7759
+        ],
+        [
+          6.1026,
+          5.7749
+        ],
+        [
+          6.1018,
+          5.7749
+        ],
+        [
+          6.0696,
+          5.763
+        ],
+        [
+          6.1046,
+          5.7801
+        ],
+        [
+          6.0817,
+          5.7866
+        ],
+        [
+          6.1458,
+          5.8302
+        ],
+        [
+          6.0686,
+          5.7704
+        ],
+        [
+          6.0601,
+          5.7648
+        ],
+        [
+          6.0687,
+          5.7704
+        ],
+        [
+          6.0689,
+          5.7701
+        ],
+        [
+          6.1454,
+          5.8305
+        ],
+        [
+          6.0722,
+          5.7818
+        ],
+        [
+          5.9854,
+          5.7315
+        ],
+        [
+          6.0575,
+          5.7642
+        ],
+        [
+          6.0576,
+          5.7641
+        ],
+        [
+          6.1292,
+          5.8309
+        ],
+        [
+          6.0601,
+          5.763
+        ],
+        [
+          6.1723,
+          5.839
+        ],
+        [
+          6.0337,
+          5.7588
+        ],
+        [
+          6.0658,
+          5.7649
+        ],
+        [
+          6.0026,
+          5.7516
+        ],
+        [
+          6.0478,
+          5.7581
+        ],
+        [
+          6.0848,
+          5.7844
+        ],
+        [
+          5.994,
+          5.7491
+        ],
+        [
+          5.9864,
+          5.7323
+        ],
+        [
+          6.1726,
+          5.8441
+        ],
+        [
+          6.1447,
+          5.8314
+        ],
+        [
+          6.1152,
+          5.8118
+        ],
+        [
+          6.0659,
+          5.77
+        ],
+        [
+          6.1071,
+          5.8013
+        ],
+        [
+          6.1453,
+          5.8308
+        ],
+        [
+          6.0724,
+          5.7786
+        ],
+        [
+          6.0018,
+          5.7515
+        ],
+        [
+          6.0768,
+          5.7839
+        ],
+        [
+          6.0629,
+          5.7626
+        ],
+        [
+          6.0599,
+          5.7575
+        ],
+        [
+          6.0605,
+          5.7539
+        ],
+        [
+          6.0482,
+          5.7581
+        ],
+        [
+          6.0547,
+          5.7515
+        ],
+        [
+          6.0545,
+          5.7519
+        ],
+        [
+          6.0578,
+          5.757
+        ],
+        [
+          6.0618,
+          5.7595
+        ],
+        [
+          6.06,
+          5.7599
+        ],
+        [
+          6.0613,
+          5.7512
+        ],
+        [
+          6.0623,
+          5.7597
+        ]
+      ],
+      "editBbox": [
+        5.9847913,
+        5.7307418,
+        6.1738253,
+        5.845375
+      ],
+      "name": "Map Eku, Abraka and Obiaruku Delta State for Smart and Resilience City Development ",
+      "shortDescription": "Adding missing buildings to OSM is crucial for improving both the accuracy and usefulness of the map. By including these buildings, users can better navigate their surroundings, easily locate homes, businesses, and services. Additionally, accurate building data supports emergency response and humanitarian efforts, enabling teams to plan, coordinate, and execute rescue operations more efficiently i",
+      "bbox": [
+        5.970137,
+        5.718517,
+        6.185516,
+        5.867764
+      ],
+      "centre": [
+        6.0778265000000005,
+        5.7931405
+      ],
+      "created": "2026-11-17T18:41:21.837000Z",
+      "status": "PUBLISHED",
+      "countries": [
+        "Nigeria"
+      ],
+      "organisation": "TomTom",
+      "campaigns": [],
+      "mappingTypes": [
+        "BUILDINGS",
+        "ROADS"
+      ],
+      "percentMapped": 57,
+      "percentValidated": 11,
+      "changesetComment": "#hotosm-project-69669 #tt_event #MappersSquad #YouthMappers #MappersSquadDec2026 Added, Modified Buildings and Highways",
+      "metadataAt": "2026-12-01T18:56:39Z"
+    },
+    {
+      "id": 50365,
+      "source": "changesets",
+      "changesets": [
+        192716575,
+        192717236
+      ],
+      "mappers": [
+        "Erlend Nilsen Anfinnsen"
+      ],
+      "firstEdit": "2026-12-01T17:01:31Z",
+      "lastEdit": "2026-12-01T17:17:11Z",
+      "editPoints": [
+        [
+          -73.9735,
+          5.0028
+        ],
+        [
+          6.1152,
+          5.8118
+        ]
+      ],
+      "editBbox": [
+        -73.9734908,
+        5.0028015,
+        6.1165483,
+        5.8136996
+      ],
+      "name": "Mapa de afectaciones proyecto Chivor II Norte Bacatá",
+      "shortDescription": "Mapa agectaciones Torres de Alta Tensión en la regiones de Tabio y Subachoque Utilizar el visor de imagenes mundiales de Esri (Claridad Beta) para mapear este proyecto",
+      "bbox": [
+        -74.231428,
+        4.856714,
+        -73.905623,
+        5.180473
+      ],
+      "centre": [
+        -74.06852549999999,
+        5.0185935
+      ],
+      "created": "2026-05-09T12:45:02.326000Z",
+      "status": "PUBLISHED",
+      "countries": [
+        "Colombia"
+      ],
+      "organisation": "Centro de Estudios  Pomote de Unaula",
+      "campaigns": [],
+      "mappingTypes": [
+        "ROADS",
+        "BUILDINGS",
+        "WATERWAYS",
+        "LAND_USE"
+      ],
+      "percentMapped": 81,
+      "percentValidated": 0,
+      "changesetComment": "#hotosm-project-50365",
+      "metadataAt": "2026-12-01T17:17:11Z"
     },
     {
       "id": 62541,
