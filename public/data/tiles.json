@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:37:51.366Z",
+ "generated": "2026-12-02T00:56:23.246Z",
  "projects": {
   "521": {
    "features": 1,
@@ -542,7 +542,7 @@
    "bbox": null
   },
   "68448": {
-   "features": 16548,
+   "features": 16703,
    "squares": 438,
    "bbox": [
     32.005846,
@@ -552,8 +552,8 @@
    ]
   },
   "69669": {
-   "features": 692,
-   "squares": 38,
+   "features": 759,
+   "squares": 46,
    "bbox": [
     5.984791,
     5.730796,
