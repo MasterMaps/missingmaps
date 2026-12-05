@@ -1,7 +1,7 @@
 {
   "hashtag": "iugnorge",
-  "generated": "2026-12-04T18:23:30.824Z",
-  "lastSequence": 7294518,
+  "generated": "2026-12-05T00:38:57.887Z",
+  "lastSequence": 7294880,
   "mappers": [
     "Heidi Bergfald",
     "mnsbdy",
@@ -1533,7 +1533,11 @@
         192817533,
         192817910,
         192818024,
-        192818247
+        192818247,
+        192860723,
+        192860848,
+        192861560,
+        192861867
       ],
       "mappers": [
         "HVaadal",
@@ -1649,7 +1653,7 @@
         "Øystein Fidjestøl"
       ],
       "firstEdit": "2026-10-27T19:59:55Z",
-      "lastEdit": "2026-12-03T23:09:48Z",
+      "lastEdit": "2026-12-04T21:34:44Z",
       "editPoints": [
         [
           32.4395,
@@ -5718,6 +5722,22 @@
         [
           32.3181,
           0.5507
+        ],
+        [
+          32.2968,
+          0.5465
+        ],
+        [
+          32.2908,
+          0.5461
+        ],
+        [
+          32.2821,
+          0.5572
+        ],
+        [
+          32.2943,
+          0.5553
         ]
       ],
       "editBbox": [
@@ -5753,7 +5773,7 @@
       "percentMapped": 30,
       "percentValidated": 0,
       "changesetComment": "#hotosm-project-68448 #mapuganda #SpatialMappersUganda #tt_event mapped roads and buildings",
-      "metadataAt": "2026-12-03T23:09:48Z"
+      "metadataAt": "2026-12-04T21:34:44Z"
     },
     {
       "id": 69669,
