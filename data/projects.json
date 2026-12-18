@@ -1,7 +1,7 @@
 {
   "hashtag": "iugnorge",
-  "generated": "2026-12-17T18:20:23.426Z",
-  "lastSequence": 7312578,
+  "generated": "2026-12-18T00:35:39.263Z",
+  "lastSequence": 7312943,
   "mappers": [
     "Heidi Bergfald",
     "mnsbdy",
@@ -556,7 +556,8 @@
         192720096,
         193432950,
         193433028,
-        193433203
+        193433203,
+        193433461
       ],
       "mappers": [
         "Anders Stokka",
@@ -576,7 +577,7 @@
         "HVaadal"
       ],
       "firstEdit": "2026-12-01T16:13:22Z",
-      "lastEdit": "2026-12-17T18:17:23Z",
+      "lastEdit": "2026-12-17T18:24:36Z",
       "editPoints": [
         [
           6.1044,
@@ -825,6 +826,10 @@
         [
           6.1059,
           5.8056
+        ],
+        [
+          6.1073,
+          5.8057
         ]
       ],
       "editBbox": [
@@ -856,10 +861,10 @@
         "BUILDINGS",
         "ROADS"
       ],
-      "percentMapped": 99,
-      "percentValidated": 98,
+      "percentMapped": 100,
+      "percentValidated": 100,
       "changesetComment": "#hotosm-project-69669 #tt_event #MappersSquad #YouthMappers #MappersSquadDec2026 Added, Modified Buildings and Highways",
-      "metadataAt": "2026-12-17T18:17:23Z"
+      "metadataAt": "2026-12-17T18:24:36Z"
     },
     {
       "id": 68448,
